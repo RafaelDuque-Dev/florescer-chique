@@ -215,7 +215,7 @@
   },
   {
     "id": "CO2458",
-    "nome": "Colar Perola Concha",
+    "nome": "Colar Pérola Concha",
     "categoria": "colares",
     "destaque": false,
     "promocao": false,
@@ -229,7 +229,7 @@
   },
   {
     "id": "PU91550",
-    "nome": "Mix de Pulseiras Perolas",
+    "nome": "Mix de Pulseiras Pérolas",
     "categoria": "pulseiras",
     "destaque": false,
     "promocao": false,
@@ -266,12 +266,12 @@
     "descricao": "✨ Peças folheadas a prata 925 (10 milésimos) com verniz protetor, brilho duradouro e design moderno.",
     "imagem": "../produtos/produtos-img/FU91488-1.jpeg",
     "imagens": [
-      "../produtos/produtos-img/PU91558-1.jpeg"
+      "../produtos/produtos-img/FU91488-1.jpeg"
     ]
   },
   {
     "id": "PU91558",
-    "nome": "Pulseira com Mini Perolas Summer - Folhado a Ouro",
+    "nome": "Pulseira com Mini Pérolas Summer - Folhado a Ouro",
     "categoria": "pulseiras",
     "destaque": false,
     "promocao": false,
@@ -309,8 +309,7 @@
     "descricao": "✨ Peças folheadas a prata 925 (10 milésimos) com verniz protetor, brilho duradouro e design moderno.",
     "imagem": "../produtos/produtos-img/BR92477-1.jpeg",
     "imagens": [
-      "../produtos/produtos-img/BR92477-1.jpeg",
-      "../produtos/produtos-img/BR92477-2.jpeg"
+      "../produtos/produtos-img/BR92477-1.jpeg"
     ]
   },
   {

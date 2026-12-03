@@ -2,46 +2,52 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Minha Sacola | Florescer Chique</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="Revise sua sacola da Florescer Chique e envie o pedido pelo WhatsApp.">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <title>Minha Sacola | Florescer Chique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles/style.css">
-  <link rel="stylesheet" href="../styles/catalogo.css">
   <link rel="stylesheet" href="../styles/sacola.css">
-
 </head>
 <body>
-
-    <header> 
-    <img class="logo-header" src="/img/logo.png" alt="Logotipo Florescer Chique">
+  <header class="site-header">
+    <a class="logo-link" href="../index.html" aria-label="Florescer Chique">
+      <img class="logo-header" src="../img/Logo.png" alt="Florescer Chique">
+    </a>
+    <p>Revise seus favoritos antes de chamar a loja</p>
   </header>
 
-  <nav aria-label="Menu principal">
+  <nav class="site-nav" aria-label="Menu principal">
     <ul>
       <li><a href="../index.html">Home</a></li>
-      <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="contato.html">Contato</a></li>
     </ul>
   </nav>
 
   <main class="sacola-container">
-    <h1>Minha Sacola</h1>
-    <div id="lista-sacola"></div>
+    <div class="section-heading">
+      <p class="section-kicker">Seu pedido</p>
+      <h1>Minha Sacola</h1>
+    </div>
+
+    <div id="lista-sacola" aria-live="polite"></div>
 
     <div class="acoes-sacola">
-      <a href="catalogo.html">← Voltar ao catálogo</a>
-      <a href="#" class="btn-whatsapp" onclick="enviarSacolaWhatsApp()">
-        Enviar para o WhatsApp
-      </a>
+      <a href="catalogo.html" class="link-voltar">&#8592; Voltar ao catálogo</a>
+      <button type="button" class="btn-whatsapp" onclick="enviarSacolaWhatsApp()">Enviar para o WhatsApp</button>
     </div>
   </main>
 
   <a class="whatsapp" href="https://wa.me/5511989065804" target="_blank" rel="noopener noreferrer" aria-label="Converse pelo WhatsApp">
-      <img src="../img/icons8-whatsapp-48.png" alt="WhatsApp">
+    <img src="../img/icons8-whatsapp-48.png" alt="WhatsApp">
   </a>
 
-
+  <script src="../js/site.js" defer></script>
   <script src="../js/sacola.js" defer></script>
 </body>
 </html>

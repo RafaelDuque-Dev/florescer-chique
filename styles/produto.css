@@ -1,224 +1,165 @@
-@import url("style.css");
-
-/* =========================
-   LAYOUT PRINCIPAL
-   ========================= */
-main {
-  display: flex;
-  justify-content: center;
-}
-
-/* =========================
-   CONTAINER DO PRODUTO
-   ========================= */
 .detalhes-produto {
-  display: flex;
-  flex-wrap: wrap;
-  padding: 2rem;
-  gap: 2.5rem;
-  max-width: 1200px;
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: clamp(2.2rem, 5vw, 4rem) 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(320px, 0.88fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
 }
 
-/* =========================
-   GALERIA / IMAGEM
-   ========================= */
-.galeria img {
+.galeria {
+  min-width: 0;
+}
+
+.carrossel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #eee9df;
+  box-shadow: var(--shadow-soft);
+}
+
+.carrossel .imagens {
+  position: relative;
+}
+
+.imagem-carrossel {
   width: 100%;
-  max-width: 580px; /* Mantém o limite de largura que você já tinha */
-  height: 550px;    /* Define uma altura padrão para todas as imagens */
-  object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer, cortando as bordas se necessário */
-  
-  /* Seus estilos originais preservados */
-  border-radius: 16px;
-  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
-  border: 1px solid var(--color-borda-suave);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  display: none;
 }
 
-/* =========================
-   INFO DO PRODUTO
-   ========================= */
-.info {
-  max-width: 420px;
+.imagem-carrossel.ativa {
+  display: block;
 }
 
-/* ID / SKU */
-.produto-id {
-  font-size: 0.9rem;
-  font-family: var(--font-text-alt);
-  color: var(--color-destaque);
-  margin-bottom: 0.5rem;
-  letter-spacing: 0.5px;
+.carrossel button {
+  position: absolute;
+  top: 50%;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(63, 64, 60, 0.72);
+  color: #fff;
+  cursor: pointer;
+  transform: translateY(-50%);
+  z-index: 2;
 }
 
-/* TÍTULO */
-.produto-titulo {
-  font-size: 1.8rem;
-  font-family: var(--font-title-primary);
-  color: var(--color-primaria);
-  margin-bottom: 1rem;
+.carrossel button:hover,
+.carrossel button:focus-visible {
+  background: var(--color-primaria);
 }
 
-/* DESCRIÇÃO */
-.produto-descricao {
-  font-size: 1.05rem;
-  line-height: 1.7;
-  font-family: var(--font-text-primary);
-  color: var(--color-texto);
-  margin-bottom: 1.5rem;
+.carrossel .anterior {
+  left: 12px;
 }
 
-/* PREÇO */
-.produto-preco {
-  font-size: 1.6rem;
-  font-family: var(--font-title-alt);
-  color: var(--color-terciaria);
-  margin-bottom: 1.5rem;
+.carrossel .proximo {
+  right: 12px;
 }
 
 .selo-promocao-produto {
   position: absolute;
-  top: 15px;
-  left: 15px;
-  background: #c0392b;
-  color: #fff;
-  padding: 6px 10px;
+  top: 14px;
+  left: 14px;
+  z-index: 3;
+  padding: 0.42rem 0.62rem;
   border-radius: 6px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  z-index: 10;
+  background: #b9473f;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.info {
+  padding: 1.2rem;
+  background: #fff;
+  border: 1px solid rgba(222, 216, 204, 0.8);
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+}
+
+.produto-id {
+  margin: 0 0 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.produto-titulo {
+  margin: 0 0 0.9rem;
+  color: var(--color-primaria);
+  font-family: var(--font-title-primary);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.1;
+}
+
+.produto-descricao {
+  margin: 0 0 1rem;
+  color: var(--color-texto);
+  line-height: 1.7;
+}
+
+.produto-preco {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0 1.3rem;
+}
+
+.produto-preco .preco-novo {
+  font-size: 1.5rem;
 }
 
 .badge-desconto {
-  background: #c0392b;
+  padding: 0.28rem 0.5rem;
+  border-radius: 6px;
+  background: #b9473f;
   color: #fff;
-  font-size: 0.75rem;
-  padding: 4px 8px;
-  border-radius: 4px;
-  margin-left: 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
 }
 
-
-/* =========================
-   BOTÃO WHATSAPP
-   ========================= */
+.lista-cuidados {
+  margin: 0 0 1.2rem;
+  padding-left: 1.2rem;
+  line-height: 1.7;
+}
 
 .acoes-produto {
   display: flex;
-  gap: 12px;
-  margin-top: 15px;
   flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
 }
 
 .botao-sacola {
-  background-color: #6b7f6a;
-  color: var(--color-secundaria);
-  font-family: var(--font-text-primary);
-  font-size: 0.9rem;
-  border: none;
-  padding: 10px 14px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-weight: 500;
+  width: 100%;
 }
 
-.botao-sacola:hover {
-  background-color: #556a55;
-    transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
-}
-
-/* =========================
-   CARROSSEL
-   ========================= */
-.carrossel {
-  position: relative;
-  max-width: 550px;
-  overflow: hidden;
-}
-
-.carrossel .imagens {
-  display: flex;
-  transition: transform 0.5s ease-in-out;
-}
-
-.carrossel .imagem-carrossel {
-  min-width: 100%;
-  display: none;
-}
-
-.carrossel .imagem-carrossel.ativa {
-  display: block;
-}
-
-/* BOTÕES DO CARROSSEL */
-.carrossel button {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: rgba(46, 32, 32, 0.6);
-  color: var(--color-secundaria);
-  border: none;
-  padding: 10px 14px;
-  cursor: pointer;
-  border-radius: 50%;
-  z-index: 10;
-  transition: background-color 0.3s ease;
-}
-
-.carrossel button:hover {
-  background-color: var(--color-primaria);
-}
-
-.carrossel .anterior {
-  left: 10px;
-}
-
-.carrossel .proximo {
-  right: 10px;
-}
-
-/* =========================
-   RESPONSIVIDADE
-   ========================= */
-
-/* Tablets */
-@media (max-width: 768px) {
+@media (max-width: 860px) {
   .detalhes-produto {
-    flex-direction: column;
-    align-items: center;
-    padding: 1.5rem;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .detalhes-produto {
+    width: min(100% - 1rem, 1180px);
   }
 
   .info {
-    max-width: 100%;
-    text-align: center;
+    padding: 1rem;
   }
 
-  .produto-preco {
-    font-size: 1.4rem;
-  }
-}
-
-/* Celulares pequenos */
-@media (max-width: 480px) {
-  .galeria img {
-    height: 320px; /* Altura menor para telas pequenas */
-    border-radius: 12px; /* Opcional: bordas levemente menores no mobile */
-  }
-  .produto-titulo {
-    font-size: 1.5rem;
-  }
-
-  .produto-descricao {
-    font-size: 0.95rem;
-  }
-
-  .produto-preco {
-    font-size: 1.3rem;
-  }
-
-  .botao-sacola {
-    width: 100%;
-    justify-content: center;
+  .carrossel button {
+    width: 38px;
+    height: 38px;
   }
 }

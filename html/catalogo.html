@@ -3,22 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+  <meta name="description" content="Catálogo da Florescer Chique com brincos, colares, pulseiras, braceletes e conjuntos.">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
   <title>Catálogo | Florescer Chique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles/style.css">
   <link rel="stylesheet" href="../styles/catalogo.css">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header> 
-    <img class="logo-header" src="/img/logo.png" alt="Logotipo Florescer Chique">
-    <p>Transforme seu visual com elegância e sofisticação</p>
-    <a href="sacola.html" class="sacola">
-      👜 <span id="contador-sacola">0</span>
+  <header class="site-header">
+    <a class="logo-link" href="../index.html" aria-label="Florescer Chique">
+      <img class="logo-header" src="../img/Logo.png" alt="Florescer Chique">
+    </a>
+    <p>Semijoias para florescer sua beleza todos os dias</p>
+    <a href="sacola.html" class="sacola" aria-label="Abrir sacola">
+      <span aria-hidden="true">&#128717;</span>
+      <span id="contador-sacola">0</span>
     </a>
   </header>
 
-  <nav aria-label="Menu principal">
+  <nav class="site-nav" aria-label="Menu principal">
     <ul>
       <li><a href="../index.html">Home</a></li>
       <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
@@ -27,17 +33,16 @@
     </ul>
   </nav>
 
-  
+  <main class="section-catalogo">
+    <div class="section-heading">
+      <p class="section-kicker">Escolha por estilo</p>
+      <h1 class="subtitle">Catálogo Completo</h1>
+    </div>
 
-  <!-- Seção de catálogo -->
-  <section class="section-catalogo">
-    <h2 class="subtitle">Catálogo Completo</h2>
-
-    <!-- Filtros -->
-    <div class="filtros">
-      <label for="filtro-categoria">Filtrar por Categoria</label>
+    <form class="filtros" aria-label="Filtros do catálogo">
+      <label for="filtro-categoria">Categoria</label>
       <select id="filtro-categoria">
-        <option value="todos">Todas as Categorias</option>
+        <option value="todos">Todas as categorias</option>
         <option value="brincos">Brincos</option>
         <option value="colares">Colares</option>
         <option value="pulseiras">Pulseiras</option>
@@ -47,24 +52,15 @@
 
       <label for="filtro-ordem">Ordenar</label>
       <select id="filtro-ordem">
-        <option value="">Ordenar por</option>
+        <option value="">Padrão</option>
         <option value="destaques">Destaques</option>
-        <option value="menor_preco">Menor Preço</option>
-        <option value="maior_preco">Maior Preço</option>
+        <option value="menor_preco">Menor preço</option>
+        <option value="maior_preco">Maior preço</option>
       </select>
-    </div>
-    
+    </form>
 
-    <!-- Produtos -->
-    <div id="catalogo-lista" class="grid">
-      <!-- Exemplo de produto -->
-      <div class="produto">
-        <img src="../img/produto-exemplo.jpg" alt="Produto Exemplo">
-        <h3>Brinco Elegante</h3>
-        <p>R$ 89,90</p>
-      </div>
-    </div>
-  </section>
+    <div id="catalogo-lista" class="grid" aria-live="polite"></div>
+  </main>
 
   <footer>
     <div>
@@ -75,17 +71,15 @@
         <li><a href="https://www.tiktok.com/@thaisterzian138?_r=1&_t=ZS-93LkWDaBdsT" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="../img/icons8-tiktok-48.png" alt="TikTok"></a></li>
       </ul>
     </div>
-    <p>&copy; 2025 Florescer Chique. Todos os direitos reservados.</p>
-    <p>Desenvolvido por <a href="creativeduquestudio.com.br" target="_blank" rel="noopener noreferrer">Creative Duque Studio</a></p>
+    <p>&copy; 2026 Florescer Chique. Todos os direitos reservados.</p>
+    <p>Desenvolvido por <a href="https://creativeduquestudio.com.br/" target="_blank" rel="noopener noreferrer">Creative Duque Studio</a></p>
 
     <a class="whatsapp" href="https://wa.me/5511989065804" target="_blank" rel="noopener noreferrer" aria-label="Converse pelo WhatsApp">
       <img src="../img/icons8-whatsapp-48.png" alt="WhatsApp">
     </a>
   </footer>
 
-  <!-- Scripts -->
-  <script src="app.js" defer></script>
-  <script src="../js/catalogo.js"></script>
-  <script src="../js/produto.js"></script>
+  <script src="../js/site.js" defer></script>
+  <script src="../js/catalogo.js" defer></script>
 </body>
 </html>

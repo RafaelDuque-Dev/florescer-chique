@@ -1,9 +1,12 @@
-@import url("style.css");
+.section-sobre {
+  padding: clamp(2.2rem, 5vw, 4rem) 0;
+}
 
 .section-sobre p {
-  max-width: 800px;
-  line-height: 1.6;
-  color: #666;
-  font-size: 1.1rem;
-  margin-bottom: 40px;
+  max-width: 860px;
+  margin: 0 auto 1.25rem;
+  color: var(--color-texto);
+  font-size: 1.05rem;
+  line-height: 1.85;
+  text-align: center;
 }

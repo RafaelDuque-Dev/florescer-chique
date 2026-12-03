@@ -3,26 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
-  <title>Catálogo | Florescer Chique</title>
+  <meta name="description" content="Detalhes da semijoia selecionada na Florescer Chique.">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <title>Produto | Florescer Chique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles/style.css">
   <link rel="stylesheet" href="../styles/catalogo.css">
   <link rel="stylesheet" href="../styles/produto.css">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header> 
-    <img class="logo-header" src="/img/logo.png" alt="Logotipo Florescer Chique">
-    <p>Transforme seu visual com elegância e sofisticação</p>
-    <a href="sacola.html" class="sacola">
-      👜 <span id="contador-sacola">0</span>
+  <header class="site-header">
+    <a class="logo-link" href="../index.html" aria-label="Florescer Chique">
+      <img class="logo-header" src="../img/Logo.png" alt="Florescer Chique">
+    </a>
+    <p>Semijoias para florescer sua beleza todos os dias</p>
+    <a href="sacola.html" class="sacola" aria-label="Abrir sacola">
+      <span aria-hidden="true">&#128717;</span>
+      <span id="contador-sacola">0</span>
     </a>
   </header>
 
-  <nav aria-label="Menu principal">
+  <nav class="site-nav" aria-label="Menu principal">
     <ul>
       <li><a href="../index.html">Home</a></li>
-      <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="contato.html">Contato</a></li>
     </ul>
@@ -42,17 +48,15 @@
         <li><a href="https://www.tiktok.com/@thaisterzian138?_r=1&_t=ZS-93LkWDaBdsT" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="../img/icons8-tiktok-48.png" alt="TikTok"></a></li>
       </ul>
     </div>
-    <p>&copy; 2025 Florescer Chique. Todos os direitos reservados.</p>
-    <p>Desenvolvido por <a href="creativeduquestudio.com.br" target="_blank" rel="noopener noreferrer">Creative Duque Studio</a></p>
+    <p>&copy; 2026 Florescer Chique. Todos os direitos reservados.</p>
+    <p>Desenvolvido por <a href="https://creativeduquestudio.com.br/" target="_blank" rel="noopener noreferrer">Creative Duque Studio</a></p>
 
     <a class="whatsapp" href="https://wa.me/5511989065804" target="_blank" rel="noopener noreferrer" aria-label="Converse pelo WhatsApp">
       <img src="../img/icons8-whatsapp-48.png" alt="WhatsApp">
     </a>
   </footer>
 
-  <!-- Scripts -->
-  <script src="app.js" defer></script>
-  <script src="../js/catalogo.js"></script>
-  <script src="../js/produto.js"></script>
+  <script src="../js/site.js" defer></script>
+  <script src="../js/produto.js" defer></script>
 </body>
 </html>
